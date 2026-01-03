@@ -12,7 +12,7 @@ public class ContactApp extends Application {
     @Override
     public void start(Stage stage) {
 
-        // Input fields
+        
         TextField nameField = new TextField();
         nameField.setPromptText("Name");
 
